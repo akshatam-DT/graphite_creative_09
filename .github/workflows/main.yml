@@ -37,10 +37,10 @@ jobs:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         run: |
           curl -s -H "Authorization: Bearer $SONAR_TOKEN" \
-            "https://sonarcloud.io/api/measures/component?component=<project-key>&metricKeys=bugs,vulnerabilities,code_smells,coverage,duplicated_lines_density,security_hotspots" \
+            "https://sonarcloud.io/api/measures/component?component=akshatam-DT_graphite_creative_09&metricKeys=bugs,vulnerabilities,code_smells,coverage,duplicated_lines_density,security_hotspots" \
             > sonar-measures.json
           curl -s -H "Authorization: Bearer $SONAR_TOKEN" \
-            "https://sonarcloud.io/api/qualitygates/project_status?projectKey=<project-key>" \
+            "https://sonarcloud.io/api/qualitygates/project_status?projectKey=akshatam-DT_graphite_creative_09" \
             > sonar-gate.json
 
       - uses: actions/upload-artifact@v4

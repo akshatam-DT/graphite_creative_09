@@ -30,3 +30,4 @@ jobs:
           args: >
             -Dsonar.organization=akshatam-dt
             -Dsonar.projectKey=akshatam-DT_graphite_creative_09
+            -Dsonar.qualitygate.wait=true
